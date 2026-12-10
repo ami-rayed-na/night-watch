@@ -1,0 +1,17 @@
+PASS seq 1
+PASS seq 2
+PASS seq 3
+PASS seq 4
+PASS seq 5
+PASS seq 6
+PASS seq 7
+PASS seq 6
+PASS validation, concurrent debit, exact duplicate, mismatch
+PASS gap timeout and stale event
+PASS hold capacity, fraud release, session isolation
+PASS internal credit
+PASS extra fields, strict operators, Unicode, history including declines
+PASS compilation failure preserves old rules
+PASS one batch request and cached reuse (mock provider)
+
+Live Groq API and public hosting not tested; batch test uses mock.
